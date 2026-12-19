@@ -1,4 +1,1 @@
-{
-  "schemaVersion": 1,
-  "tournaments": []
-}
+{"schemaVersion":1,"tournaments":[{"id":"21e3c974-b289-4195-991b-454e4feb5856","revision":"ce686b6d-79f5-4ac9-9c6c-b7558271f834","revisionNumber":1,"displayName":"Cardceus - December League Challenge","gameType":"TCG","eventType":"LEAGUE_CHALLENGE","phase":"SETUP","updatedAt":"2026-12-19T00:25:21.110Z"}]}
